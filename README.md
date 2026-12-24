@@ -5,6 +5,8 @@ Build Autonomous Multi-Agent Systems · Saras AI Institute
 
 ---
 
+> **Python version:** Use **Python 3.11–3.13** (Python 3.14+ is not yet supported by all dependencies such as `chromadb`/`onnxruntime`).
+
 ## Objective
 
 Build the QA agent as a standalone component. It connects to the Lab 3.1
